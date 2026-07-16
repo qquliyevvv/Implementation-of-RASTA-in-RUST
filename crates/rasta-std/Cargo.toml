@@ -1,0 +1,15 @@
+[package]
+name = "rasta-std"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Standard-library adapters for rasta-core"
+
+[lib]
+path = "src/lib.rs"
+
+[dependencies]
+rasta-platform = { path = "../rasta-platform", default-features = false }
+
+[lints]
+workspace = true

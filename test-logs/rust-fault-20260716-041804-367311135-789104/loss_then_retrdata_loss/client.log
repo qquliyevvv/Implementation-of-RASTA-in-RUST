@@ -1,0 +1,24 @@
+[LOG] Starting RaSTA endpoint: Client
+[LOG] Local UDP: 127.0.0.1:50000
+[LOG] Remote UDP: 127.0.0.1:50001
+[LOG] Redundancy channels: 1
+[LOG] IDs: local=0x00000060, remote=0x00000061
+[LOG] RaSTA network: 1
+[LOG] Protocol version: 0303
+[LOG] Safety code: None
+[LOG] Redundancy check: None
+[LOG] Timers: T_MAX=5000ms, T_H=500ms, T_SEQ=100ms; N_DIAGNOSE=40 messages
+[LOG] Nsendmax: 10
+[LOG] MWA=5, NmaxPacket=4, NdiagWindow=20
+[LOG] Message count: 3
+[LOG] Client sent ConnectionRequest
+[LOG] State Changed: Opening -> Up
+[LOG] Client sent payload 1: 'Hello from A 1/3'
+[LOG] Client received payload 1: 'Hello from B 1/3'
+[LOG] Client sent payload 2: 'Hello from A 2/3'
+[LOG] Client received payload 2: 'Hello from B 2/3'
+[LOG] Client sent payload 3: 'Hello from A 3/3'
+[LOG] Client received payload 3: 'Hello from B 3/3'
+[LOG] Heartbeats observed: sent=6, received=3
+[LOG] Graceful disconnect sent with reason 0
+[RESULT] PASS: client completed bidirectional exchange

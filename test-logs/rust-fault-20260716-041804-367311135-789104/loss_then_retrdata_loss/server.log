@@ -1,0 +1,31 @@
+[LOG] Starting RaSTA endpoint: Server
+[LOG] Local UDP: 127.0.0.1:50002
+[LOG] Remote UDP: 127.0.0.1:50003
+[LOG] Redundancy channels: 1
+[LOG] IDs: local=0x00000061, remote=0x00000060
+[LOG] RaSTA network: 1
+[LOG] Protocol version: 0303
+[LOG] Safety code: None
+[LOG] Redundancy check: None
+[LOG] Timers: T_MAX=5000ms, T_H=500ms, T_SEQ=100ms; N_DIAGNOSE=40 messages
+[LOG] Nsendmax: 10
+[LOG] MWA=5, NmaxPacket=4, NdiagWindow=20
+[LOG] Message count: 3
+[LOG] Server opened and is waiting in Down
+[LOG] State Changed: Down -> Opening
+[LOG] State Changed: Opening -> Up
+[LOG] State Changed: Up -> RetransmissionRequested
+[LOG] State Changed: RetransmissionRequested -> RetransmissionRunning
+[LOG] State Changed: RetransmissionRunning -> RetransmissionRequested
+[LOG] State Changed: RetransmissionRequested -> RetransmissionRunning
+[LOG] Server received payload 1: 'Hello from A 1/3'
+[LOG] Server sent payload 1: 'Hello from B 1/3'
+[LOG] State Changed: RetransmissionRunning -> Up
+[LOG] Server received payload 2: 'Hello from A 2/3'
+[LOG] Server sent payload 2: 'Hello from B 2/3'
+[LOG] Server received payload 3: 'Hello from A 3/3'
+[LOG] Server sent payload 3: 'Hello from B 3/3'
+[LOG] State Changed: Up -> Closed
+[LOG] Heartbeats observed: sent=3, received=4
+[LOG] Graceful disconnect received with reason 0
+[RESULT] PASS: server completed bidirectional exchange

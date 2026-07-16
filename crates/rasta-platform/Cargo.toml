@@ -1,0 +1,13 @@
+[package]
+name = "rasta-platform"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "no_std platform contracts for the RaSTA protocol engine"
+
+[lib]
+path = "src/lib.rs"
+
+[lints]
+workspace = true
+

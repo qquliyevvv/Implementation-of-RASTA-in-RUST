@@ -1,0 +1,18 @@
+[package]
+name = "rasta-node"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Desktop CLI wiring for the RaSTA protocol engine"
+
+[[bin]]
+name = "rasta_node"
+path = "src/main.rs"
+
+[dependencies]
+rasta-core = { path = "../../crates/rasta-core", default-features = false }
+rasta-platform = { path = "../../crates/rasta-platform" }
+rasta-std = { path = "../../crates/rasta-std" }
+
+[lints]
+workspace = true

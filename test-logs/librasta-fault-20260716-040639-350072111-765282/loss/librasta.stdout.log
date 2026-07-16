@@ -1,0 +1,280 @@
+[07/16/26|04:06:57 (Epoch time: 1784167617602)][DEBUG][RaSTA HANDLE_INIT] Loaded accepted version: 0303
+->   R (ID = 0x61)
+[07/16/26|04:06:57 (Epoch time: 1784167617602)][DEBUG][RaSTA RedMux init] init memory for 0 listen ports
+[07/16/26|04:06:57 (Epoch time: 1784167617602)][DEBUG][RaSTA RedMux init] loading listen from config
+[07/16/26|04:06:57 (Epoch time: 1784167617602)][DEBUG][RaSTA Red init] space for 1 connected channels
+[07/16/26|04:06:57 (Epoch time: 1784167617602)][DEBUG][RaSTA RedMux init] initialization done
+[07/16/26|04:06:57 (Epoch time: 1784167617602)][DEBUG][RaSTA RedMux bind] binding transport socket 1/1 to 127.0.0.1:48002
+[07/16/26|04:06:57 (Epoch time: 1784167617602)][DEBUG][RaSTA EVENT-SYSTEM] event-system started | 1/2 fd events and 0/4 timed events active
+[07/16/26|04:06:58 (Epoch time: 1784167618003)][DEBUG][RaSTA RedMux receive] Channel 0 calling receive
+[07/16/26|04:06:58 (Epoch time: 1784167618003)][DEBUG][RaSTA RedMux receive] channel 0 received data len = 50
+[07/16/26|04:06:58 (Epoch time: 1784167618003)][DEBUG][RaSTA Red receive] Channel 0: ptr=0x5605f430c230
+[07/16/26|04:06:58 (Epoch time: 1784167618003)][DEBUG][RaSTA Red receive] channel 0: correct seq. nr. delivering to next layer
+[07/16/26|04:06:58 (Epoch time: 1784167618003)][DEBUG][RaSTA Red receive] channel 0: seq_pdu=0, seq_rx=18446744073709551615
+[07/16/26|04:06:58 (Epoch time: 1784167618003)][DEBUG][RaSTA Red deliver deferq] f_deliverDeferQueue called
+[07/16/26|04:06:58 (Epoch time: 1784167618003)][DEBUG][RaSTA Red deliver deferq] deferq contains seq_pdu=0
+[07/16/26|04:06:58 (Epoch time: 1784167618003)][DEBUG][RaSTA RECEIVE] Received packet 6200 from 96 to 97 42
+[07/16/26|04:06:58 (Epoch time: 1784167618003)][DEBUG][RaSTA HANDLE: ConnectionRequest] Received ConnectionRequest from 96
+[07/16/26|04:06:58 (Epoch time: 1784167618003)][DEBUG][RaSTA HANDLE: ConnectionRequest] Using 500 as initial sequence number
+[07/16/26|04:06:58 (Epoch time: 1784167618003)][DEBUG][RaSTA HANDLE: ConnectionRequest] Client has version 0303
+[07/16/26|04:06:58 (Epoch time: 1784167618003)][DEBUG][RaSTA HANDLE: ConnectionRequest] Version accepted
+[07/16/26|04:06:58 (Epoch time: 1784167618003)][DEBUG][RaSTA HANDLE: ConnectionRequest] Send Connection Response - waiting for Heartbeat
+[07/16/26|04:06:58 (Epoch time: 1784167618003)][DEBUG][RaSTA RedMux send] sending a data packet to id 0x60
+[07/16/26|04:06:58 (Epoch time: 1784167618003)][DEBUG][RaSTA RedMux send] current seq_tx=0
+[07/16/26|04:06:58 (Epoch time: 1784167618003)][DEBUG][RaSTA RedMux send] redundancy packet created
+[07/16/26|04:06:58 (Epoch time: 1784167618003)][DEBUG][RaSTA RedMux send] Sending on transport channel 1/1
+[07/16/26|04:06:58 (Epoch time: 1784167618003)][DEBUG][RaSTA RedMux send] Sent data over channel 127.0.0.1:48003
+[07/16/26|04:06:58 (Epoch time: 1784167618003)][DEBUG][RaSTA Red send] Data sent over all transport channels
+[07/16/26|04:06:58 (Epoch time: 1784167618003)][DEBUG][RaSTA Red deliver deferq] remove message from deferq
+[07/16/26|04:06:58 (Epoch time: 1784167618003)][DEBUG][RaSTA Red deliver deferq] deferq doesn't contain seq_pdu=1
+[07/16/26|04:06:58 (Epoch time: 1784167618003)][DEBUG][RaSTA RedMux receive] Channel 0 calling receive
+[07/16/26|04:06:58 (Epoch time: 1784167618003)][DEBUG][RaSTA RedMux receive] channel 0 received data len = 36
+[07/16/26|04:06:58 (Epoch time: 1784167618003)][DEBUG][RaSTA Red receive] Channel 0: ptr=0x5605f430c230
+[07/16/26|04:06:58 (Epoch time: 1784167618003)][DEBUG][RaSTA Red receive] channel 0: correct seq. nr. delivering to next layer
+[07/16/26|04:06:58 (Epoch time: 1784167618003)][DEBUG][RaSTA Red receive] channel 0: seq_pdu=1, seq_rx=0
+[07/16/26|04:06:58 (Epoch time: 1784167618003)][DEBUG][RaSTA Red deliver deferq] f_deliverDeferQueue called
+[07/16/26|04:06:58 (Epoch time: 1784167618003)][DEBUG][RaSTA Red deliver deferq] deferq contains seq_pdu=1
+[07/16/26|04:06:58 (Epoch time: 1784167618003)][DEBUG][RaSTA RECEIVE] Received packet 6220 from 96 to 97 28
+[07/16/26|04:06:58 (Epoch time: 1784167618003)][DEBUG][RaSTA RECEIVE] Checking packet ...
+[07/16/26|04:06:58 (Epoch time: 1784167618003)][DEBUG][RaSTA HANDLE: Heartbeat] Received heartbeat from 96
+[07/16/26|04:06:58 (Epoch time: 1784167618003)][DEBUG][RaSTA HANDLE: Heartbeat] Establish connection
+[07/16/26|04:06:58 (Epoch time: 1784167618003)][DEBUG][RaSTA HANDLE: Heartbeat] Heartbeat is valid connection successful
+[07/16/26|04:06:58 (Epoch time: 1784167618003)][DEBUG][RaSTA Red deliver deferq] remove message from deferq
+[07/16/26|04:06:58 (Epoch time: 1784167618003)][DEBUG][RaSTA Red deliver deferq] deferq doesn't contain seq_pdu=2
+[07/16/26|04:06:58 (Epoch time: 1784167618003)][DEBUG][RaSTA EVENT-SYSTEM] event-system started | 2/3 fd events and 2/4 timed events active
+[07/16/26|04:06:58 (Epoch time: 1784167618003)][DEBUG][RaSTA RedMux receive] Channel 0 calling receive
+[07/16/26|04:06:58 (Epoch time: 1784167618003)][DEBUG][RaSTA RedMux receive] channel 0 received data len = 54
+[07/16/26|04:06:58 (Epoch time: 1784167618003)][DEBUG][RaSTA Red receive] Channel 0: ptr=0x5605f430c230
+[07/16/26|04:06:58 (Epoch time: 1784167618003)][DEBUG][RaSTA Red receive] channel 0: correct seq. nr. delivering to next layer
+[07/16/26|04:06:58 (Epoch time: 1784167618003)][DEBUG][RaSTA Red receive] channel 0: seq_pdu=2, seq_rx=1
+[07/16/26|04:06:58 (Epoch time: 1784167618003)][DEBUG][RaSTA Red deliver deferq] f_deliverDeferQueue called
+[07/16/26|04:06:58 (Epoch time: 1784167618003)][DEBUG][RaSTA Red deliver deferq] deferq contains seq_pdu=2
+[07/16/26|04:06:58 (Epoch time: 1784167618003)][DEBUG][RaSTA RECEIVE] Received packet 6240 from 96 to 97 46
+[07/16/26|04:06:58 (Epoch time: 1784167618003)][DEBUG][RaSTA RECEIVE] Checking packet ...
+[07/16/26|04:06:58 (Epoch time: 1784167618003)][DEBUG][RaSTA HANDLE: Data] received Data
+[07/16/26|04:06:58 (Epoch time: 1784167618003)][DEBUG][RaSTA HANDLE: Data] SN in SEQ
+[07/16/26|04:06:58 (Epoch time: 1784167618003)][DEBUG][RaSTA HANDLE: Data] CTS in SEQ
+[07/16/26|04:06:58 (Epoch time: 1784167618003)][DEBUG][RaSTA add to buffer] received 1 application messages
+[07/16/26|04:06:58 (Epoch time: 1784167618003)][DEBUG][RaSTA remove confirmed] confirming messages with SN_PDU <= 500
+[07/16/26|04:06:58 (Epoch time: 1784167618003)][DEBUG][RaSTA Red deliver deferq] remove message from deferq
+[07/16/26|04:06:58 (Epoch time: 1784167618003)][DEBUG][RaSTA Red deliver deferq] deferq doesn't contain seq_pdu=3
+Hello from A 1/3[07/16/26|04:06:58 (Epoch time: 1784167618003)][DEBUG][RaSTA EVENT-SYSTEM] event-system started | 2/3 fd events and 2/4 timed events active
+[07/16/26|04:06:58 (Epoch time: 1784167618503)][DEBUG][RaSTA RedMux receive] Channel 0 calling receive
+[07/16/26|04:06:58 (Epoch time: 1784167618503)][DEBUG][RaSTA RedMux receive] channel 0 received data len = 36
+[07/16/26|04:06:58 (Epoch time: 1784167618503)][DEBUG][RaSTA Red receive] Channel 0: ptr=0x5605f430c230
+[07/16/26|04:06:58 (Epoch time: 1784167618503)][DEBUG][RaSTA Red receive] channel 0: correct seq. nr. delivering to next layer
+[07/16/26|04:06:58 (Epoch time: 1784167618503)][DEBUG][RaSTA Red receive] channel 0: seq_pdu=3, seq_rx=2
+[07/16/26|04:06:58 (Epoch time: 1784167618503)][DEBUG][RaSTA Red deliver deferq] f_deliverDeferQueue called
+[07/16/26|04:06:58 (Epoch time: 1784167618503)][DEBUG][RaSTA Red deliver deferq] deferq contains seq_pdu=3
+[07/16/26|04:06:58 (Epoch time: 1784167618503)][DEBUG][RaSTA RECEIVE] Received packet 6220 from 96 to 97 28
+[07/16/26|04:06:58 (Epoch time: 1784167618503)][DEBUG][RaSTA RECEIVE] Checking packet ...
+[07/16/26|04:06:58 (Epoch time: 1784167618503)][DEBUG][RaSTA HANDLE: Heartbeat] Received heartbeat from 96
+[07/16/26|04:06:58 (Epoch time: 1784167618503)][DEBUG][RaSTA HANDLE: Heartbeat] SN in SEQ
+[07/16/26|04:06:58 (Epoch time: 1784167618503)][DEBUG][RaSTA HANDLE: Heartbeat] CTS in SEQ
+[07/16/26|04:06:58 (Epoch time: 1784167618503)][DEBUG][RaSTA remove confirmed] confirming messages with SN_PDU <= 500
+[07/16/26|04:06:58 (Epoch time: 1784167618503)][DEBUG][RaSTA Red deliver deferq] remove message from deferq
+[07/16/26|04:06:58 (Epoch time: 1784167618503)][DEBUG][RaSTA Red deliver deferq] deferq doesn't contain seq_pdu=4
+[07/16/26|04:06:58 (Epoch time: 1784167618503)][DEBUG][RaSTA HEARTBEAT] send Heartbeat
+[07/16/26|04:06:58 (Epoch time: 1784167618503)][DEBUG][RaSTA RedMux send] sending a data packet to id 0x60
+[07/16/26|04:06:58 (Epoch time: 1784167618503)][DEBUG][RaSTA RedMux send] current seq_tx=1
+[07/16/26|04:06:58 (Epoch time: 1784167618503)][DEBUG][RaSTA RedMux send] redundancy packet created
+[07/16/26|04:06:58 (Epoch time: 1784167618503)][DEBUG][RaSTA RedMux send] Sending on transport channel 1/1
+[07/16/26|04:06:58 (Epoch time: 1784167618503)][DEBUG][RaSTA RedMux send] Sent data over channel 127.0.0.1:48003
+[07/16/26|04:06:58 (Epoch time: 1784167618503)][DEBUG][RaSTA Red send] Data sent over all transport channels
+[07/16/26|04:06:58 (Epoch time: 1784167618503)][DEBUG][RaSTA HEARTBEAT] Heartbeat sent to 96
+[07/16/26|04:06:58 (Epoch time: 1784167618601)][DEBUG][RaSTA send] data in send queue
+[07/16/26|04:06:58 (Epoch time: 1784167618611)][DEBUG][RaSTA send handler] send data
+[07/16/26|04:06:58 (Epoch time: 1784167618611)][DEBUG][RaSTA send handler] Messages waiting to be sent: 1
+[07/16/26|04:06:58 (Epoch time: 1784167618611)][DEBUG][RaSTA send handler] Sending 1 application messages from queue
+[07/16/26|04:06:58 (Epoch time: 1784167618611)][DEBUG][RaSTA send handler] Adding application message to data packet
+[07/16/26|04:06:58 (Epoch time: 1784167618611)][DEBUG][RaSTA RedMux send] sending a data packet to id 0x60
+[07/16/26|04:06:58 (Epoch time: 1784167618611)][DEBUG][RaSTA RedMux send] current seq_tx=2
+[07/16/26|04:06:58 (Epoch time: 1784167618611)][DEBUG][RaSTA RedMux send] redundancy packet created
+[07/16/26|04:06:58 (Epoch time: 1784167618611)][DEBUG][RaSTA RedMux send] Sending on transport channel 1/1
+[07/16/26|04:06:58 (Epoch time: 1784167618611)][DEBUG][RaSTA RedMux send] Sent data over channel 127.0.0.1:48003
+[07/16/26|04:06:58 (Epoch time: 1784167618611)][DEBUG][RaSTA Red send] Data sent over all transport channels
+[07/16/26|04:06:58 (Epoch time: 1784167618611)][DEBUG][RaSTA send handler] Sent data packet from queue
+[07/16/26|04:06:59 (Epoch time: 1784167619003)][DEBUG][RaSTA RedMux receive] Channel 0 calling receive
+[07/16/26|04:06:59 (Epoch time: 1784167619003)][DEBUG][RaSTA RedMux receive] channel 0 received data len = 36
+[07/16/26|04:06:59 (Epoch time: 1784167619003)][DEBUG][RaSTA Red receive] Channel 0: ptr=0x5605f430c230
+[07/16/26|04:06:59 (Epoch time: 1784167619003)][DEBUG][RaSTA Red receive] channel 0: correct seq. nr. delivering to next layer
+[07/16/26|04:06:59 (Epoch time: 1784167619003)][DEBUG][RaSTA Red receive] channel 0: seq_pdu=4, seq_rx=3
+[07/16/26|04:06:59 (Epoch time: 1784167619003)][DEBUG][RaSTA Red deliver deferq] f_deliverDeferQueue called
+[07/16/26|04:06:59 (Epoch time: 1784167619003)][DEBUG][RaSTA Red deliver deferq] deferq contains seq_pdu=4
+[07/16/26|04:06:59 (Epoch time: 1784167619003)][DEBUG][RaSTA RECEIVE] Received packet 6220 from 96 to 97 28
+[07/16/26|04:06:59 (Epoch time: 1784167619003)][DEBUG][RaSTA RECEIVE] Checking packet ...
+[07/16/26|04:06:59 (Epoch time: 1784167619003)][DEBUG][RaSTA HANDLE: Heartbeat] Received heartbeat from 96
+[07/16/26|04:06:59 (Epoch time: 1784167619003)][DEBUG][RaSTA HANDLE: Heartbeat] SN in SEQ
+[07/16/26|04:06:59 (Epoch time: 1784167619003)][DEBUG][RaSTA HANDLE: Heartbeat] CTS in SEQ
+[07/16/26|04:06:59 (Epoch time: 1784167619003)][DEBUG][RaSTA remove confirmed] confirming messages with SN_PDU <= 501
+[07/16/26|04:06:59 (Epoch time: 1784167619003)][DEBUG][RaSTA remove confirmed] removing packet with sn = 502
+[07/16/26|04:06:59 (Epoch time: 1784167619003)][DEBUG][RaSTA Red deliver deferq] remove message from deferq
+[07/16/26|04:06:59 (Epoch time: 1784167619003)][DEBUG][RaSTA Red deliver deferq] deferq doesn't contain seq_pdu=5
+[07/16/26|04:06:59 (Epoch time: 1784167619112)][DEBUG][RaSTA HEARTBEAT] send Heartbeat
+[07/16/26|04:06:59 (Epoch time: 1784167619112)][DEBUG][RaSTA RedMux send] sending a data packet to id 0x60
+[07/16/26|04:06:59 (Epoch time: 1784167619112)][DEBUG][RaSTA RedMux send] current seq_tx=3
+[07/16/26|04:06:59 (Epoch time: 1784167619112)][DEBUG][RaSTA RedMux send] redundancy packet created
+[07/16/26|04:06:59 (Epoch time: 1784167619112)][DEBUG][RaSTA RedMux send] Sending on transport channel 1/1
+[07/16/26|04:06:59 (Epoch time: 1784167619112)][DEBUG][RaSTA RedMux send] Sent data over channel 127.0.0.1:48003
+[07/16/26|04:06:59 (Epoch time: 1784167619112)][DEBUG][RaSTA Red send] Data sent over all transport channels
+[07/16/26|04:06:59 (Epoch time: 1784167619112)][DEBUG][RaSTA HEARTBEAT] Heartbeat sent to 96
+[07/16/26|04:06:59 (Epoch time: 1784167619213)][DEBUG][RaSTA RedMux receive] Channel 0 calling receive
+[07/16/26|04:06:59 (Epoch time: 1784167619213)][DEBUG][RaSTA RedMux receive] channel 0 received data len = 36
+[07/16/26|04:06:59 (Epoch time: 1784167619213)][DEBUG][RaSTA Red receive] Channel 0: ptr=0x5605f430c230
+[07/16/26|04:06:59 (Epoch time: 1784167619213)][DEBUG][RaSTA Red receive] channel 0: correct seq. nr. delivering to next layer
+[07/16/26|04:06:59 (Epoch time: 1784167619213)][DEBUG][RaSTA Red receive] channel 0: seq_pdu=5, seq_rx=4
+[07/16/26|04:06:59 (Epoch time: 1784167619213)][DEBUG][RaSTA Red deliver deferq] f_deliverDeferQueue called
+[07/16/26|04:06:59 (Epoch time: 1784167619213)][DEBUG][RaSTA Red deliver deferq] deferq contains seq_pdu=5
+[07/16/26|04:06:59 (Epoch time: 1784167619213)][DEBUG][RaSTA RECEIVE] Received packet 6212 from 96 to 97 28
+[07/16/26|04:06:59 (Epoch time: 1784167619213)][DEBUG][RaSTA RECEIVE] Checking packet ...
+[07/16/26|04:06:59 (Epoch time: 1784167619213)][INFO ][RaSTA receive] received RetrReq
+[07/16/26|04:06:59 (Epoch time: 1784167619213)][INFO ][RaSTA receive] RetrReq SNinSeq
+[07/16/26|04:06:59 (Epoch time: 1784167619213)][DEBUG][RaSTA remove confirmed] confirming messages with SN_PDU <= 501
+[07/16/26|04:06:59 (Epoch time: 1784167619213)][DEBUG][RaSTA RedMux send] sending a data packet to id 0x60
+[07/16/26|04:06:59 (Epoch time: 1784167619213)][DEBUG][RaSTA RedMux send] current seq_tx=4
+[07/16/26|04:06:59 (Epoch time: 1784167619213)][DEBUG][RaSTA RedMux send] redundancy packet created
+[07/16/26|04:06:59 (Epoch time: 1784167619213)][DEBUG][RaSTA RedMux send] Sending on transport channel 1/1
+[07/16/26|04:06:59 (Epoch time: 1784167619213)][DEBUG][RaSTA RedMux send] Sent data over channel 127.0.0.1:48003
+[07/16/26|04:06:59 (Epoch time: 1784167619213)][DEBUG][RaSTA Red send] Data sent over all transport channels
+[07/16/26|04:06:59 (Epoch time: 1784167619213)][INFO ][RaSTA receive] send RetrRes
+[07/16/26|04:06:59 (Epoch time: 1784167619213)][INFO ][RaSTA retransmission] found 0 unconfirmed packets
+[07/16/26|04:06:59 (Epoch time: 1784167619213)][DEBUG][RaSTA RedMux send] sending a data packet to id 0x60
+[07/16/26|04:06:59 (Epoch time: 1784167619213)][DEBUG][RaSTA RedMux send] current seq_tx=5
+[07/16/26|04:06:59 (Epoch time: 1784167619213)][DEBUG][RaSTA RedMux send] redundancy packet created
+[07/16/26|04:06:59 (Epoch time: 1784167619213)][DEBUG][RaSTA RedMux send] Sending on transport channel 1/1
+[07/16/26|04:06:59 (Epoch time: 1784167619213)][DEBUG][RaSTA RedMux send] Sent data over channel 127.0.0.1:48003
+[07/16/26|04:06:59 (Epoch time: 1784167619213)][DEBUG][RaSTA Red send] Data sent over all transport channels
+[07/16/26|04:06:59 (Epoch time: 1784167619213)][DEBUG][RaSTA Red deliver deferq] remove message from deferq
+[07/16/26|04:06:59 (Epoch time: 1784167619213)][DEBUG][RaSTA Red deliver deferq] deferq doesn't contain seq_pdu=6
+[07/16/26|04:06:59 (Epoch time: 1784167619713)][DEBUG][RaSTA RedMux receive] Channel 0 calling receive
+[07/16/26|04:06:59 (Epoch time: 1784167619713)][DEBUG][RaSTA RedMux receive] channel 0 received data len = 36
+[07/16/26|04:06:59 (Epoch time: 1784167619713)][DEBUG][RaSTA Red receive] Channel 0: ptr=0x5605f430c230
+[07/16/26|04:06:59 (Epoch time: 1784167619713)][DEBUG][RaSTA Red receive] channel 0: correct seq. nr. delivering to next layer
+[07/16/26|04:06:59 (Epoch time: 1784167619713)][DEBUG][RaSTA Red receive] channel 0: seq_pdu=6, seq_rx=5
+[07/16/26|04:06:59 (Epoch time: 1784167619713)][DEBUG][RaSTA Red deliver deferq] f_deliverDeferQueue called
+[07/16/26|04:06:59 (Epoch time: 1784167619713)][DEBUG][RaSTA Red deliver deferq] deferq contains seq_pdu=6
+[07/16/26|04:06:59 (Epoch time: 1784167619713)][DEBUG][RaSTA RECEIVE] Received packet 6220 from 96 to 97 28
+[07/16/26|04:06:59 (Epoch time: 1784167619713)][DEBUG][RaSTA RECEIVE] Checking packet ...
+[07/16/26|04:06:59 (Epoch time: 1784167619713)][DEBUG][RaSTA HANDLE: Heartbeat] Received heartbeat from 96
+[07/16/26|04:06:59 (Epoch time: 1784167619713)][DEBUG][RaSTA HANDLE: Heartbeat] SN in SEQ
+[07/16/26|04:06:59 (Epoch time: 1784167619713)][DEBUG][RaSTA HANDLE: Heartbeat] CTS in SEQ
+[07/16/26|04:06:59 (Epoch time: 1784167619713)][DEBUG][RaSTA remove confirmed] confirming messages with SN_PDU <= 505
+[07/16/26|04:06:59 (Epoch time: 1784167619713)][DEBUG][RaSTA Red deliver deferq] remove message from deferq
+[07/16/26|04:06:59 (Epoch time: 1784167619714)][DEBUG][RaSTA Red deliver deferq] deferq doesn't contain seq_pdu=7
+[07/16/26|04:06:59 (Epoch time: 1784167619714)][DEBUG][RaSTA HEARTBEAT] send Heartbeat
+[07/16/26|04:06:59 (Epoch time: 1784167619714)][DEBUG][RaSTA RedMux send] sending a data packet to id 0x60
+[07/16/26|04:06:59 (Epoch time: 1784167619714)][DEBUG][RaSTA RedMux send] current seq_tx=6
+[07/16/26|04:06:59 (Epoch time: 1784167619714)][DEBUG][RaSTA RedMux send] redundancy packet created
+[07/16/26|04:06:59 (Epoch time: 1784167619714)][DEBUG][RaSTA RedMux send] Sending on transport channel 1/1
+[07/16/26|04:06:59 (Epoch time: 1784167619714)][DEBUG][RaSTA RedMux send] Sent data over channel 127.0.0.1:48003
+[07/16/26|04:06:59 (Epoch time: 1784167619714)][DEBUG][RaSTA Red send] Data sent over all transport channels
+[07/16/26|04:06:59 (Epoch time: 1784167619714)][DEBUG][RaSTA HEARTBEAT] Heartbeat sent to 96
+[07/16/26|04:07:00 (Epoch time: 1784167620102)][DEBUG][RaSTA send] data in send queue
+[07/16/26|04:07:00 (Epoch time: 1784167620112)][DEBUG][RaSTA send handler] send data
+[07/16/26|04:07:00 (Epoch time: 1784167620112)][DEBUG][RaSTA send handler] Messages waiting to be sent: 1
+[07/16/26|04:07:00 (Epoch time: 1784167620112)][DEBUG][RaSTA send handler] Sending 1 application messages from queue
+[07/16/26|04:07:00 (Epoch time: 1784167620112)][DEBUG][RaSTA send handler] Adding application message to data packet
+[07/16/26|04:07:00 (Epoch time: 1784167620112)][DEBUG][RaSTA RedMux send] sending a data packet to id 0x60
+[07/16/26|04:07:00 (Epoch time: 1784167620112)][DEBUG][RaSTA RedMux send] current seq_tx=7
+[07/16/26|04:07:00 (Epoch time: 1784167620112)][DEBUG][RaSTA RedMux send] redundancy packet created
+[07/16/26|04:07:00 (Epoch time: 1784167620112)][DEBUG][RaSTA RedMux send] Sending on transport channel 1/1
+[07/16/26|04:07:00 (Epoch time: 1784167620112)][DEBUG][RaSTA RedMux send] Sent data over channel 127.0.0.1:48003
+[07/16/26|04:07:00 (Epoch time: 1784167620112)][DEBUG][RaSTA Red send] Data sent over all transport channels
+[07/16/26|04:07:00 (Epoch time: 1784167620112)][DEBUG][RaSTA send handler] Sent data packet from queue
+[07/16/26|04:07:00 (Epoch time: 1784167620612)][DEBUG][RaSTA HEARTBEAT] send Heartbeat
+[07/16/26|04:07:00 (Epoch time: 1784167620612)][DEBUG][RaSTA RedMux send] sending a data packet to id 0x60
+[07/16/26|04:07:00 (Epoch time: 1784167620612)][DEBUG][RaSTA RedMux send] current seq_tx=8
+[07/16/26|04:07:00 (Epoch time: 1784167620612)][DEBUG][RaSTA RedMux send] redundancy packet created
+[07/16/26|04:07:00 (Epoch time: 1784167620612)][DEBUG][RaSTA RedMux send] Sending on transport channel 1/1
+[07/16/26|04:07:00 (Epoch time: 1784167620613)][DEBUG][RaSTA RedMux send] Sent data over channel 127.0.0.1:48003
+[07/16/26|04:07:00 (Epoch time: 1784167620613)][DEBUG][RaSTA Red send] Data sent over all transport channels
+[07/16/26|04:07:00 (Epoch time: 1784167620613)][DEBUG][RaSTA HEARTBEAT] Heartbeat sent to 96
+[07/16/26|04:07:01 (Epoch time: 1784167621113)][DEBUG][RaSTA HEARTBEAT] send Heartbeat
+[07/16/26|04:07:01 (Epoch time: 1784167621113)][DEBUG][RaSTA RedMux send] sending a data packet to id 0x60
+[07/16/26|04:07:01 (Epoch time: 1784167621113)][DEBUG][RaSTA RedMux send] current seq_tx=9
+[07/16/26|04:07:01 (Epoch time: 1784167621113)][DEBUG][RaSTA RedMux send] redundancy packet created
+[07/16/26|04:07:01 (Epoch time: 1784167621113)][DEBUG][RaSTA RedMux send] Sending on transport channel 1/1
+[07/16/26|04:07:01 (Epoch time: 1784167621113)][DEBUG][RaSTA RedMux send] Sent data over channel 127.0.0.1:48003
+[07/16/26|04:07:01 (Epoch time: 1784167621113)][DEBUG][RaSTA Red send] Data sent over all transport channels
+[07/16/26|04:07:01 (Epoch time: 1784167621113)][DEBUG][RaSTA HEARTBEAT] Heartbeat sent to 96
+[07/16/26|04:07:01 (Epoch time: 1784167621603)][DEBUG][RaSTA send] data in send queue
+[07/16/26|04:07:01 (Epoch time: 1784167621613)][DEBUG][RaSTA HEARTBEAT] send Heartbeat
+[07/16/26|04:07:01 (Epoch time: 1784167621613)][DEBUG][RaSTA RedMux send] sending a data packet to id 0x60
+[07/16/26|04:07:01 (Epoch time: 1784167621613)][DEBUG][RaSTA RedMux send] current seq_tx=10
+[07/16/26|04:07:01 (Epoch time: 1784167621613)][DEBUG][RaSTA RedMux send] redundancy packet created
+[07/16/26|04:07:01 (Epoch time: 1784167621613)][DEBUG][RaSTA RedMux send] Sending on transport channel 1/1
+[07/16/26|04:07:01 (Epoch time: 1784167621613)][DEBUG][RaSTA RedMux send] Sent data over channel 127.0.0.1:48003
+[07/16/26|04:07:01 (Epoch time: 1784167621613)][DEBUG][RaSTA Red send] Data sent over all transport channels
+[07/16/26|04:07:01 (Epoch time: 1784167621613)][DEBUG][RaSTA HEARTBEAT] Heartbeat sent to 96
+[07/16/26|04:07:01 (Epoch time: 1784167621613)][DEBUG][RaSTA send handler] send data
+[07/16/26|04:07:01 (Epoch time: 1784167621613)][DEBUG][RaSTA send handler] Messages waiting to be sent: 1
+[07/16/26|04:07:01 (Epoch time: 1784167621613)][DEBUG][RaSTA send handler] Sending 1 application messages from queue
+[07/16/26|04:07:01 (Epoch time: 1784167621613)][DEBUG][RaSTA send handler] Adding application message to data packet
+[07/16/26|04:07:01 (Epoch time: 1784167621613)][DEBUG][RaSTA RedMux send] sending a data packet to id 0x60
+[07/16/26|04:07:01 (Epoch time: 1784167621613)][DEBUG][RaSTA RedMux send] current seq_tx=11
+[07/16/26|04:07:01 (Epoch time: 1784167621613)][DEBUG][RaSTA RedMux send] redundancy packet created
+[07/16/26|04:07:01 (Epoch time: 1784167621613)][DEBUG][RaSTA RedMux send] Sending on transport channel 1/1
+[07/16/26|04:07:01 (Epoch time: 1784167621613)][DEBUG][RaSTA RedMux send] Sent data over channel 127.0.0.1:48003
+[07/16/26|04:07:01 (Epoch time: 1784167621613)][DEBUG][RaSTA Red send] Data sent over all transport channels
+[07/16/26|04:07:01 (Epoch time: 1784167621613)][DEBUG][RaSTA send handler] Sent data packet from queue
+[07/16/26|04:07:02 (Epoch time: 1784167622114)][DEBUG][RaSTA HEARTBEAT] send Heartbeat
+[07/16/26|04:07:02 (Epoch time: 1784167622114)][DEBUG][RaSTA RedMux send] sending a data packet to id 0x60
+[07/16/26|04:07:02 (Epoch time: 1784167622114)][DEBUG][RaSTA RedMux send] current seq_tx=12
+[07/16/26|04:07:02 (Epoch time: 1784167622114)][DEBUG][RaSTA RedMux send] redundancy packet created
+[07/16/26|04:07:02 (Epoch time: 1784167622114)][DEBUG][RaSTA RedMux send] Sending on transport channel 1/1
+[07/16/26|04:07:02 (Epoch time: 1784167622114)][DEBUG][RaSTA RedMux send] Sent data over channel 127.0.0.1:48003
+[07/16/26|04:07:02 (Epoch time: 1784167622114)][DEBUG][RaSTA Red send] Data sent over all transport channels
+[07/16/26|04:07:02 (Epoch time: 1784167622114)][DEBUG][RaSTA HEARTBEAT] Heartbeat sent to 96
+[07/16/26|04:07:02 (Epoch time: 1784167622615)][DEBUG][RaSTA HEARTBEAT] send Heartbeat
+[07/16/26|04:07:02 (Epoch time: 1784167622615)][DEBUG][RaSTA RedMux send] sending a data packet to id 0x60
+[07/16/26|04:07:02 (Epoch time: 1784167622615)][DEBUG][RaSTA RedMux send] current seq_tx=13
+[07/16/26|04:07:02 (Epoch time: 1784167622615)][DEBUG][RaSTA RedMux send] redundancy packet created
+[07/16/26|04:07:02 (Epoch time: 1784167622615)][DEBUG][RaSTA RedMux send] Sending on transport channel 1/1
+[07/16/26|04:07:02 (Epoch time: 1784167622615)][DEBUG][RaSTA RedMux send] Sent data over channel 127.0.0.1:48003
+[07/16/26|04:07:02 (Epoch time: 1784167622615)][DEBUG][RaSTA Red send] Data sent over all transport channels
+[07/16/26|04:07:02 (Epoch time: 1784167622615)][DEBUG][RaSTA HEARTBEAT] Heartbeat sent to 96
+[07/16/26|04:07:03 (Epoch time: 1784167623115)][DEBUG][RaSTA HEARTBEAT] send Heartbeat
+[07/16/26|04:07:03 (Epoch time: 1784167623115)][DEBUG][RaSTA RedMux send] sending a data packet to id 0x60
+[07/16/26|04:07:03 (Epoch time: 1784167623115)][DEBUG][RaSTA RedMux send] current seq_tx=14
+[07/16/26|04:07:03 (Epoch time: 1784167623115)][DEBUG][RaSTA RedMux send] redundancy packet created
+[07/16/26|04:07:03 (Epoch time: 1784167623115)][DEBUG][RaSTA RedMux send] Sending on transport channel 1/1
+[07/16/26|04:07:03 (Epoch time: 1784167623115)][DEBUG][RaSTA RedMux send] Sent data over channel 127.0.0.1:48003
+[07/16/26|04:07:03 (Epoch time: 1784167623115)][DEBUG][RaSTA Red send] Data sent over all transport channels
+[07/16/26|04:07:03 (Epoch time: 1784167623115)][DEBUG][RaSTA HEARTBEAT] Heartbeat sent to 96
+[07/16/26|04:07:03 (Epoch time: 1784167623615)][DEBUG][RaSTA HEARTBEAT] send Heartbeat
+[07/16/26|04:07:03 (Epoch time: 1784167623615)][DEBUG][RaSTA RedMux send] sending a data packet to id 0x60
+[07/16/26|04:07:03 (Epoch time: 1784167623615)][DEBUG][RaSTA RedMux send] current seq_tx=15
+[07/16/26|04:07:03 (Epoch time: 1784167623615)][DEBUG][RaSTA RedMux send] redundancy packet created
+[07/16/26|04:07:03 (Epoch time: 1784167623615)][DEBUG][RaSTA RedMux send] Sending on transport channel 1/1
+[07/16/26|04:07:03 (Epoch time: 1784167623616)][DEBUG][RaSTA RedMux send] Sent data over channel 127.0.0.1:48003
+[07/16/26|04:07:03 (Epoch time: 1784167623616)][DEBUG][RaSTA Red send] Data sent over all transport channels
+[07/16/26|04:07:03 (Epoch time: 1784167623616)][DEBUG][RaSTA HEARTBEAT] Heartbeat sent to 96
+[07/16/26|04:07:04 (Epoch time: 1784167624116)][DEBUG][RaSTA HEARTBEAT] send Heartbeat
+[07/16/26|04:07:04 (Epoch time: 1784167624116)][DEBUG][RaSTA RedMux send] sending a data packet to id 0x60
+[07/16/26|04:07:04 (Epoch time: 1784167624116)][DEBUG][RaSTA RedMux send] current seq_tx=16
+[07/16/26|04:07:04 (Epoch time: 1784167624116)][DEBUG][RaSTA RedMux send] redundancy packet created
+[07/16/26|04:07:04 (Epoch time: 1784167624116)][DEBUG][RaSTA RedMux send] Sending on transport channel 1/1
+[07/16/26|04:07:04 (Epoch time: 1784167624116)][DEBUG][RaSTA RedMux send] Sent data over channel 127.0.0.1:48003
+[07/16/26|04:07:04 (Epoch time: 1784167624116)][DEBUG][RaSTA Red send] Data sent over all transport channels
+[07/16/26|04:07:04 (Epoch time: 1784167624116)][DEBUG][RaSTA HEARTBEAT] Heartbeat sent to 96
+[07/16/26|04:07:04 (Epoch time: 1784167624616)][DEBUG][RaSTA HEARTBEAT] send Heartbeat
+[07/16/26|04:07:04 (Epoch time: 1784167624616)][DEBUG][RaSTA RedMux send] sending a data packet to id 0x60
+[07/16/26|04:07:04 (Epoch time: 1784167624616)][DEBUG][RaSTA RedMux send] current seq_tx=17
+[07/16/26|04:07:04 (Epoch time: 1784167624616)][DEBUG][RaSTA RedMux send] redundancy packet created
+[07/16/26|04:07:04 (Epoch time: 1784167624616)][DEBUG][RaSTA RedMux send] Sending on transport channel 1/1
+[07/16/26|04:07:04 (Epoch time: 1784167624616)][DEBUG][RaSTA RedMux send] Sent data over channel 127.0.0.1:48003
+[07/16/26|04:07:04 (Epoch time: 1784167624616)][DEBUG][RaSTA Red send] Data sent over all transport channels
+[07/16/26|04:07:04 (Epoch time: 1784167624616)][DEBUG][RaSTA HEARTBEAT] Heartbeat sent to 96
+[07/16/26|04:07:04 (Epoch time: 1784167624714)][DEBUG][RaSTA HEARTBEAT] T_i timer expired
+[07/16/26|04:07:04 (Epoch time: 1784167624714)][DEBUG][RaSTA RedMux send] sending a data packet to id 0x60
+[07/16/26|04:07:04 (Epoch time: 1784167624714)][DEBUG][RaSTA RedMux send] current seq_tx=18
+[07/16/26|04:07:04 (Epoch time: 1784167624714)][DEBUG][RaSTA RedMux send] redundancy packet created
+[07/16/26|04:07:04 (Epoch time: 1784167624714)][DEBUG][RaSTA RedMux send] Sending on transport channel 1/1
+[07/16/26|04:07:04 (Epoch time: 1784167624714)][DEBUG][RaSTA RedMux send] Sent data over channel 127.0.0.1:48003
+[07/16/26|04:07:04 (Epoch time: 1784167624714)][DEBUG][RaSTA Red send] Data sent over all transport channels
+[07/16/26|04:07:04 (Epoch time: 1784167624714)][DEBUG][RaSTA RedMux remove channel] closing transport channel 1/1
+[07/16/26|04:07:04 (Epoch time: 1784167624714)][DEBUG][RaSTA HEARTBEAT] T_i timer expired - [91mdisconnected[0m
+[07/16/26|04:07:04 (Epoch time: 1784167624714)][DEBUG][RaSTA Cleanup] Cleanup called
+[07/16/26|04:07:04 (Epoch time: 1784167624714)][DEBUG][RaSTA RedMux close] closing socket 1/1
+[07/16/26|04:07:04 (Epoch time: 1784167624714)][DEBUG][RaSTA Red cleanup] Cleanup complete
+[07/16/26|04:07:04 (Epoch time: 1784167624714)][DEBUG][RaSTA Cleanup] Cleanup done

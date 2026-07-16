@@ -1,0 +1,27 @@
+[proxy] a2b 127.0.0.1:50001 -> 127.0.0.1:50002 | b2a 127.0.0.1:50003 -> 127.0.0.1:50000
+[proxy] fault: drop Data #1 on a2b
+[proxy] fault: drop RetrData #1 on a2b
+[a2b] ConnReq    50B sn=100 cs=0      -> fwd
+[b2a] ConnResp   50B sn=500 cs=100    -> fwd
+[a2b] HB         36B sn=101 cs=500    -> fwd
+[a2b] Data       54B sn=102 cs=500    -> DROPPED
+[a2b] HB         36B sn=103 cs=500    -> fwd
+[b2a] HB         36B sn=501 cs=101    -> fwd
+[b2a] RetrReq    36B sn=502 cs=101    -> fwd
+[a2b] RetrResp   36B sn=104 cs=502    -> fwd
+[a2b] RetrData   54B sn=105 cs=502    -> DROPPED
+[a2b] HB         36B sn=106 cs=502    -> fwd
+[b2a] RetrReq    36B sn=503 cs=104    -> fwd
+[a2b] RetrResp   36B sn=107 cs=503    -> fwd
+[a2b] RetrData   54B sn=108 cs=503    -> fwd
+[a2b] HB         36B sn=109 cs=503    -> fwd
+[b2a] Data       54B sn=504 cs=108    -> fwd
+[a2b] Data       54B sn=110 cs=504    -> fwd
+[b2a] Data       54B sn=505 cs=110    -> fwd
+[a2b] Data       54B sn=111 cs=505    -> fwd
+[b2a] Data       54B sn=506 cs=111    -> fwd
+[a2b] HB         36B sn=112 cs=506    -> fwd
+[b2a] HB         36B sn=507 cs=111    -> fwd
+[b2a] HB         36B sn=508 cs=112    -> fwd
+[a2b] HB         36B sn=113 cs=507    -> fwd
+[a2b] DiscReq    40B sn=114 cs=508    -> fwd
